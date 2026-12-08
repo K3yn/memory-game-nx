@@ -1,4 +1,4 @@
-# Memory Game NX v0.1
+# Memory Game NX v0.2
 
 A work in progress memory game.
 
@@ -19,7 +19,9 @@ Controls :
 
 
 Changelog :
-
-
+v0.2
+	- Fix ABI.
+	- SOUND ADDED.
+	. More levels.
 v0.1
 	- Initial Release.
