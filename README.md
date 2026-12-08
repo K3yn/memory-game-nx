@@ -10,7 +10,7 @@ The object of the game is to turn over pairs of matching cards.
 Features :
  
 	- Tactil
-	- 1 only level atm.
+	- Sound.
 	
 Controls :
 
